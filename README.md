@@ -5,8 +5,11 @@
 # 一、技术架构
 
 后台服务 springboot+mybatisplus+mysql
+
 用户端 uniapp，支持H5、小程序、APP
+
 管理后台 vue+elementUi
+
 
 #  二、角色说明
 
